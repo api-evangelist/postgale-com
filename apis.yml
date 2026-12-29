@@ -1,0 +1,31 @@
+aid: postgale-com
+name: Postgale
+description: 'Postgale is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/postgale-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-29'
+modified: '2026-12-29'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://postgale.com/
+- type: Documentation
+  url: https://postgale.com/api/v1/openapi.json
+x-submission-notes: 'OWNER SUBMISSION. Social media publishing REST API and remote MCP https://postgale.com/mcp
+  (OAuth 2.1 or API key). OpenAPI https://postgale.com/api/v1/openapi.json. Networks: Instagram, Facebook
+  Pages, Threads, TikTok Business, LinkedIn, WhatsApp Business, Telegram, Discord, Bluesky, Mastodon.
+  Human approval queue, audit log, signed webhooks.'
+x-submission-probe: 'probed 2026-12-29: site 200, invented path 404; OpenAPI 3.1.0, 247 paths; MCP 401
+  (OAuth or key)'
